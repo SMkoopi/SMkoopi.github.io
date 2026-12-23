@@ -262,6 +262,9 @@ function selectFolder(folderKey) {
         'violet': 'Folder: Violet',
         'vanessa': 'Folder: Vanessa',
         'lena': 'Folder: Lena',
+        'lena': 'Folder: Lena',
+        'keira': 'Folder: Keira',
+        'nova': 'Folder: Nova',
         'drawings': 'Folder: Drawings'
     };
 
